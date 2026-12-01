@@ -18,14 +18,14 @@ add_executable(AdventOfCode
 target_include_directories(AdventOfCode PRIVATE Shared)
 
 # --- Add all year folders ---
-foreach(YEAR RANGE 2015 2025)
+foreach(YEAR RANGE 2015 2026)
     if (EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/${YEAR}")
         add_subdirectory(${YEAR})
     endif()
 endforeach()
 
 # --- Link all yearly/day libraries ---
-foreach(YEAR RANGE 2015 2025)
+foreach(YEAR RANGE 2015 2026)
     foreach(DAY RANGE 1 25)
         set(TARGET_NAME "Year${YEAR}Day${DAY}")
         if (TARGET ${TARGET_NAME})

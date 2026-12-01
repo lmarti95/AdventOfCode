@@ -22,6 +22,7 @@ private:
     static void RunCorrectday2023(int day, std::string filenamePath);
     static void RunCorrectday2024(int day, std::string filenamePath);
     static void RunCorrectday2025(int day, std::string filenamePath);
+    static void RunCorrectday2026(int day, std::string filenamePath);
     static std::string CreatePath(int year, int day, int inputType);
 };
 

@@ -277,6 +277,19 @@
 #include "../2025/Day11/Year2025Day11.h"
 #include "../2025/Day12/Year2025Day12.h"
 
+#include "../2026/Day1/Year2026Day1.h"
+#include "../2026/Day2/Year2026Day2.h"
+#include "../2026/Day3/Year2026Day3.h"
+#include "../2026/Day4/Year2026Day4.h"
+#include "../2026/Day5/Year2026Day5.h"
+#include "../2026/Day6/Year2026Day6.h"
+#include "../2026/Day7/Year2026Day7.h"
+#include "../2026/Day8/Year2026Day8.h"
+#include "../2026/Day9/Year2026Day9.h"
+#include "../2026/Day10/Year2026Day10.h"
+#include "../2026/Day11/Year2026Day11.h"
+#include "../2026/Day12/Year2026Day12.h"
+
 void RunTranslate::RunCorrectFunction(int year, int day, int inputType) {
     switch (year) {
         case 2015:
@@ -311,6 +324,9 @@ void RunTranslate::RunCorrectFunction(int year, int day, int inputType) {
             break;
         case 2025:
             RunCorrectday2025(day, CreatePath(year, day, inputType));
+            break;
+        case 2026:
+            RunCorrectday2026(day, CreatePath(year, day, inputType));
             break;
         default:
             return;
@@ -1174,6 +1190,49 @@ void RunTranslate::RunCorrectday2025(int day, std::string filenamePath) {
             break;
         case 12:
             Year2025Day12::Run(filenamePath);
+            break;
+        default:
+            break;
+    }
+}
+
+void RunTranslate::RunCorrectday2026(int day, std::string filenamePath) {
+    switch (day) {
+        case 1:
+            Year2026Day1::Run(filenamePath);
+            break;
+        case 2:
+            Year2026Day2::Run(filenamePath);
+            break;
+        case 3:
+            Year2026Day3::Run(filenamePath);
+            break;
+        case 4:
+            Year2026Day4::Run(filenamePath);
+            break;
+        case 5:
+            Year2026Day5::Run(filenamePath);
+            break;
+        case 6:
+            Year2026Day6::Run(filenamePath);
+            break;
+        case 7:
+            Year2026Day7::Run(filenamePath);
+            break;
+        case 8:
+            Year2026Day8::Run(filenamePath);
+            break;
+        case 9:
+            Year2026Day9::Run(filenamePath);
+            break;
+        case 10:
+            Year2026Day10::Run(filenamePath);
+            break;
+        case 11:
+            Year2026Day11::Run(filenamePath);
+            break;
+        case 12:
+            Year2026Day12::Run(filenamePath);
             break;
         default:
             break;
